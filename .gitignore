@@ -1,0 +1,6 @@
+build/
+.vs/
+minikv.db
+minikv.db.tmp
+node_modules/
+dist/
